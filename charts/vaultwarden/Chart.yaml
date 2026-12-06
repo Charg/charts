@@ -3,7 +3,7 @@ apiVersion: v2
 name: vaultwarden
 description: Unofficial Bitwarden-compatible password manager server with the web vault, admin panel, SSO and SMTP.
 type: application
-version: 0.3.7
+version: 0.3.8
 appVersion: "1.37.5"
 keywords:
   - vaultwarden
@@ -26,4 +26,4 @@ annotations:
   # Digest of the appVersion image (the multi-arch index). Used whenever image.tag and
   # image.digest are both left empty, so a re-pushed upstream tag cannot change what a published
   # chart version deploys. Renovate updates it together with appVersion.
-  charg.github.io/image-digest: sha256:61d1d8b6ff7137d3f47f547bfbe8cd1b8b77b08864fd995ca029d2dfc32f3fc5
+  charg.github.io/image-digest: sha256:751ee23148086cd74f46dcc43648f83f60ead3b7c2fec103c5d61e8162209c1b
