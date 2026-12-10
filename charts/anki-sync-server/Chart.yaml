@@ -3,7 +3,7 @@ apiVersion: v2
 name: anki-sync-server
 description: Anki's self-hosted sync server, for syncing decks, review history and media between Anki clients.
 type: application
-version: 0.2.8
+version: 0.2.9
 appVersion: "26.09.4"
 keywords:
   - anki
@@ -26,4 +26,4 @@ annotations:
   # Digest of the appVersion image (the multi-arch index). Used whenever image.tag and
   # image.digest are both left empty, so a re-pushed upstream tag cannot change what a published
   # chart version deploys. Renovate updates it together with appVersion.
-  charg.github.io/image-digest: sha256:3b8e7ea8aa6b73109afc47d9363be6bf376fc633b96a45a18d89d8b264fd9c2e
+  charg.github.io/image-digest: sha256:8d86ee1f7bdddfd54daac46f3f4d1fe8ac9fa5232b570b5ae702cb2a53a9a8b4
